@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{EB0B835D-662C-5A21-96E5-2475E7307D6A}
 AppName=OpenProblemsLab
 AppVersion={#AppVersion}
 AppVerName=OpenProblemsLab {#AppVersion}
